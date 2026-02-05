@@ -1,0 +1,10 @@
+Rumah,Kos
+Serigala,Anjing
+Sekolah,Kantor
+Pantai,Gunung
+Mobil,Motor
+Mie Ayam,Mie Instan
+Kopi,Teh
+Guru,Dosen
+Dokter,Perawat
+Kucing,Harimau
